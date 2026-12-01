@@ -104,8 +104,8 @@ Text gerne in zwei Spalten:
 >
 > Zum Schluss dürfen die Kinder gemeinsam mit Schmutzli den Sack ausleeren. Darin befindet sich, was die Eltern bereitgestellt haben. Traditionell bringt Samichlaus Lebkuchen, Mandarinen, Nüsse, Schokolade und Tirggel. Am meisten Freude haben Schmutzli und die Kinder, wenn die Sachen nicht in Säcke verpackt sind, sondern lose über den Boden kullern.
 >
-> Bei Familienbesuchen **mit 4 Kindern verrechnen wir** Fr. 100.-. Für jedes weitere Kind (mit Steckbrief) gilt ein Aufschlag von Fr. 20.-.
-> Feiern ab 10 Kindern werden als Grossanlass individuell geplant und kosten ab 200.-.
+> Bei Familienbesuchen **mit 4 Kindern verrechnen wir** Fr. 100.–. Für jedes weitere Kind (mit Steckbrief) gilt ein Aufschlag von Fr. 20.–.
+> Feiern ab 10 Kindern werden als Grossanlass individuell geplant und kosten ab 200.–.
 
 #### Einstellungen
 
@@ -149,7 +149,7 @@ Text gerne in zwei Spalten:
 >
 > Ermöglichen Sie Ihren Kindern, Samichlaus und Schmutzli in der Natur anzutreffen, nach einem kurzen Spaziergang durch den nächtlichen Wald.
 >
-> Für den Aussenstandort berechnen wir **30.- pro Kind**. Dabei inbegriffen ist ein Chlaussäckli pro Kind.
+> Für den Aussenstandort berechnen wir **30.– pro Kind**. Dabei inbegriffen ist ein Chlaussäckli pro Kind.
 
 #### Einstellungen
 
@@ -193,12 +193,12 @@ beim *benutzerdefinierten Zeitplan* **nicht** vom Standard übernommen.
 
 ## Feierarten auf Spendenbasis
 
-Die entsprechenden Plugins können nicht mit einem Preis von 0.- arbeiten (da nicht dafür gemacht).
+Die entsprechenden Plugins können nicht mit einem Preis von 0.– arbeiten (da nicht dafür gemacht).
 Dies wurde umgangen, indem wir die Einstellung *Preis individuell* erhalten haben.
-Das Tool zeigt während der Buchung dann einen Preis von 0.-.
+Das Tool zeigt während der Buchung dann einen Preis von 0.–.
 
-Der Preis einer Feierart kann in den Einstellungen auf 0.- geändert werden, jedoch zeigt die URL auf die Buchungsseiten
-weiterhin den vorgängig gespeicherten Preis an. Damit dies Konsistenz ist, setzen wir immer einen Preis von 1.-.
+Der Preis einer Feierart kann in den Einstellungen auf 0.– geändert werden, jedoch zeigt die URL auf die Buchungsseiten
+weiterhin den vorgängig gespeicherten Preis an. Damit dies Konsistenz ist, setzen wir immer einen Preis von 1.–.
 
 ## FAQ
 

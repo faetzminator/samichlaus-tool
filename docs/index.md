@@ -31,7 +31,7 @@ Dokumentation des Samichlaus-Tool.
     - Felder mit Fehlern hervorheben?
 - Bug (**NEU**): Feierort mit Rechnungsadresse bei Aussenstandort in Bestätigungsmail
 - Bug: Kunde erhält bis zu 3 gleiche Mails, wenn Termin storniert wird - gemeldet
-- Bug: Termine ab 4 Kindern (Ab 100.-) bei Buchung 0.- (war 100.-, auch nicht optimal)
+- Bug: Termine ab 4 Kindern (Ab 100.–) bei Buchung 0.– (war 100.–, auch nicht optimal)
 - Webseite Allgemein
   - Texte zu Chlaussäckli von Eltern fehlen
 
