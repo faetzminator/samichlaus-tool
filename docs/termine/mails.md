@@ -16,7 +16,7 @@ Bereitstellung von Chlaussäcken:
 Spenden bei Familienfeiern:
 
 > Wir erhalten die Spenden für Familienfeiern meist bar beim Verlassen der Feier.
-> Falls Sie alternativ lieber via Bankeinzahlung oder TWINT spenden, finden Sie die QR-Codes und den Einzahlungsschein auf https://samichlaus-buelach.ch/bankverbindung/ .
+> Falls Sie alternativ lieber via Banküberweisung oder TWINT spenden, finden Sie die QR-Codes und den Einzahlungsschein auf https://samichlaus-buelach.ch/bankverbindung/ .
 > Bei einer Onlinezahlung bitte die Spende entsprechend kommentieren, sodass wir sie einem Zweck oder Besuch zuweisen können.
 >
 > Die Spenden werden zur Finanzierung des Chlaus-Einzuges am Bülacher Weihnachtsmarkt sowie für die Beschaffung und Reinigung der Kostüme und Perücken verwendet.
@@ -33,7 +33,7 @@ Termin noch nicht definitiv:
 
 > Ihr Termin ist provisorisch am x.x. ab xx:xx Uhr eingeplant.
 > Auf der betreffenden Tour haben wir noch Lücken und hoffen auf weitere Buchungen in den nächsten Tagen.
-> Deshalb lassen wir die Termine noch ein paar Tage unbestätigt. Bis spätestens Ende November werden wir alle Anfragen definitiv bestätigt haben.
+> Deshalb lassen wir die Termine noch ein paar Tage unbestätigt. Bis spätestens Ende November werden wir alle Besuche definitiv eingeplant haben.
 >
 > Wir möchten Kunden keine finalen Bestätigungen senden und ein paar Tage später merken, dass wir zwei, drei Termine tauschen müssen.
 > Durch dieses Vorgehen erreichen wir optimale Fahrzeiten und gut ausgelastete Touren. Zudem müssen wir unsere Kunden so nicht unnötig belästigen.
@@ -67,14 +67,15 @@ Titel: Infos zur Samichlaus-Buchung im Rütihof
 >
 > Herzlichen Dank für Ihre Buchung bei der St. Nikolaus-Gesellschaft Bülach!
 >
-> Ihren Termin haben wir definitiv eingeplant. Sie sollten inzwischen ein Bestätigungsmail unserer Buchungsplattform, inklusive der Daten für den Steckbrief (definitives Datum und Zeit sowie Tour-Nr.), erhalten haben.
+> Wir haben Ihren Besuch inzwischen definitiv eingeplant.
+> Die verbindliche Terminbestätigung mit allen Angaben haben Sie in einem zweiten E-Mail über unsere Buchungsplattform erhalten.
 >
 > Folgend für den Aussenstandort Rütihof noch ein paar Informationen.
 > - Sie werden beim Zugang zum Rütihof von einem Mitglied von uns empfangen, welches sicherstellt, dass alle Gäste ihre Zeit beim Samichlaus privat geniessen können.
 > - Wir halten für jedes (angemeldete) Kind ein Chlaussäckli bereit, Sie müssen dementsprechend keine Gaben mitbringen.
-> - Deshalb verrechnen wir, wie auf der Webseite und während der Buchung ausgewiesen, Fr. 30.- pro Kind.
+> - Deshalb verrechnen wir, wie auf der Webseite und während der Buchung ausgewiesen, **CHF 30.- pro Kind**.
 >
-> Bitte bezahlen Sie die Beiträge vorgängig mit Angabe des Termins (Name, Buchungsnummer, Tour-Nr.) via Bankeinzahlung oder TWINT.
+> **Bitte bezahlen Sie die Beiträge vorgängig** mit Angabe des Termins (Name, Buchungsnummer, Tour-Nr.) via Banküberweisung oder TWINT.
 > Die QR-Codes und den Einzahlungsschein dazu finden Sie auf https://samichlaus-buelach.ch/bankverbindung/ .
 >
 > Die Unkostenbeiträge werden zur Finanzierung des Chlaus-Einzuges am Bülacher Weihnachtsmarkt sowie für die Beschaffung und Reinigung der Kostüme und Perücken verwendet.
@@ -95,15 +96,19 @@ Titel: Infos zur Samichlaus-Buchung für die Familienfeier ab 4 Kindern
 >
 > Herzlichen Dank für Ihre Buchung bei der St. Nikolaus-Gesellschaft Bülach!
 >
-> Ihren Termin haben wir definitiv eingeplant. Sie sollten inzwischen ein Bestätigungsmail unserer Buchungsplattform, inklusive der Daten für den Steckbrief (definitives Datum und Zeit sowie Tour-Nr.), erhalten haben.
+> Wir haben Ihren Besuch inzwischen definitiv eingeplant.
+> Die verbindliche Terminbestätigung mit allen Angaben haben Sie in einem zweiten E-Mail über unsere Buchungsplattform erhalten.
 >
-> Für Familienfeiern ab 4 Kindern planen wir entsprechend mehr Zeit ein und haben, wie auf der Webseite ausgewiesen, die folgenden Fixpreise:
-> Bei Familienbesuchen mit 4 Kindern verrechnen wir Fr. 100.-. Für jedes weitere Kind (mit Steckbrief) gilt ein Aufschlag von Fr. 20.-.
-> Für Grossfeiern gilt der Preis, den wir mit Ihnen während des Buchungsprozesses abgemacht haben.
+> Für Familienfeiern ab vier Kindern planen wir entsprechend mehr Zeit ein. Dafür gelten die auf unserer Webseite ausgewiesenen Fixpreise:
+> - **4 Kinder: CHF 100.-**. Für jedes weitere Kind (mit Steckbrief) erhöht sich der Preis um CHF 20.-(z. B. CHF 120.- bei 5 Kindern, CHF 140.- bei 6 Kindern usw.).
+> - **Grossfeiern**: Hier gilt der Preis, den wir mit Ihnen während des Buchungsprozesses gemeinsam vereinbart haben.
 >
-> Wir erhalten die Unkostenbeiträge für Familienfeiern meist bar beim Verlassen der Feier.
-> Falls Sie alternativ lieber via Bankeinzahlung oder TWINT bezahlen, finden Sie die QR-Codes und den Einzahlungsschein auf https://samichlaus-buelach.ch/bankverbindung/ .
-> Bei einer Onlinezahlung bitte die Beiträge vorgängig mit Angabe des Termins (Name, Buchungsnummer, Tour-Nr.) begleichen.
+> Die Unkostenbeiträge für Familienfeiern können bequem via Banküberweisung oder TWINT bezahlt werden.
+> Die entsprechenden QR-Codes und den Einzahlungsschein dazu finden Sie auf https://samichlaus-buelach.ch/bankverbindung/ .
+>
+> Alternativ kann der Betrag beim Verlassen der Feier direkt an Schmutzli in bar übergeben werden.
+>
+> **Bei einer Onlinezahlung bitten wir um eine vorgängige Überweisung unter Angabe des Termins (Name, Buchungsnummer, Tour-Nr.), damit wir die Zahlung korrekt zuordnen können.**
 >
 > Die Unkostenbeiträge werden zur Finanzierung des Chlaus-Einzuges am Bülacher Weihnachtsmarkt sowie für die Beschaffung und Reinigung der Kostüme und Perücken verwendet.
 >
@@ -127,8 +132,8 @@ Titel: Steckbrief für Samichlaus dringend benötigt
 
 > Grüezi Frau/Herr xxx
 >
-> Wir haben Ihren Termin inzwischen definitiv bestätigt.
-> Sie haben daher ein zweites Bestätigungsmail der Buchungsplattform erhalten.
+> Wir haben Ihren Besuch inzwischen definitiv eingeplant.
+> Die verbindliche Terminbestätigung mit allen Angaben haben Sie in einem zweiten E-Mail über unsere Buchungsplattform erhalten.
 >
 > Leider scheint uns für Ihre Familienfeier der Kindersteckbrief zu fehlen.
 >
@@ -152,7 +157,7 @@ Titel: Abweichende Anzahl Kinder auf Steckbrief für Samichlaus
 
 > Grüezi Frau/Herr xxx
 >
-> Wir haben Ihren Termin inzwischen definitiv bestätigt und haben von Ihnen einen Steckbrief erhalten.
+> Wir haben Ihren Termin inzwischen definitiv eingeplant und haben von Ihnen einen Steckbrief erhalten.
 >
 > Ihre Buchung lautet auf X Kinder, im Steckbrief sind jedoch Y Kinder aufgeführt.
 >
