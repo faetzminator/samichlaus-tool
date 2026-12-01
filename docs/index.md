@@ -26,18 +26,14 @@ Dokumentation des Samichlaus-Tool.
 
 - Änderungen Buchung
   - Feature: Anzahl Kinder bei Buchung - Subtext für Erklärung Anzahl Steckbrief
-  - Feature: Alternativer Termin - gleiches Datum ermöglichen?
-  - Feature: Aussenstandorte ohne Feieradresse analog "Waldhüsli" von Zürich
   - Feature: Validierung während Termineingabe
     - Bessere Texte, z.B. wenn keine Nummer (Anzahl Kinder & Erwachsene)
     - Felder mit Fehlern hervorheben?
-- Feature: Popup Werbung Neumitglieder und Spenden (oder Status Buchungen etc.) auf Startseite
-- Feature: neue Seite FAQ (inkl. Top Menu)
+- Bug (**NEU**): Feierort mit Rechnungsadresse bei Aussenstandort in Bestätigungsmail
 - Bug: Kunde erhält bis zu 3 gleiche Mails, wenn Termin storniert wird - gemeldet
 - Bug: Termine ab 4 Kindern (Ab 100.-) bei Buchung 0.- (war 100.-, auch nicht optimal)
 - Webseite Allgemein
   - Texte zu Chlaussäckli von Eltern fehlen
-  - Höhe Spenden beschreiben?
 
 ### Vereinsmitglieder & Touren
 
@@ -65,5 +61,3 @@ Dokumentation des Samichlaus-Tool.
 ### Vorstand
 
 - Feature: Mailboxen für Kassier etc.?
-- Diskussion: gewisse Gemeinden streichen?
-- Diskussion: Vorschlag Spende pro Kind auf Webseite?
